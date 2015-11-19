@@ -1,0 +1,1 @@
+Alppaca does not support Windows, you can try these workarounds instead.
